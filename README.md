@@ -120,20 +120,6 @@ Based in Tamil Nadu, India.
 ![Claude Code](https://img.shields.io/badge/Claude_Code-141414?style=flat-square&logo=anthropic&logoColor=D97757)
 ![Codex](https://img.shields.io/badge/Codex-141414?style=flat-square&logo=openai&logoColor=white)
 
-## GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=manoswe&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=manoswe&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoswe&layout=compact&theme=transparent&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=manoswe&theme=github-compact&hide_border=true&area=true" />
-</p>
 
 ---
 
