@@ -1,45 +1,146 @@
-<img src="https://socialify.git.ci/ManojKumar2920/ManojKumar2920/image?description=1&descriptionEditable=A%20Passionate%20Software%20Engineer%20From%20Tamilnadu%2C%20India&name=1&pattern=Plus&theme=Light" alt="ManojKumar2920" />
 
-![](https://komarev.com/ghpvc/?username=ManojKumar2920&color=blue&abbreviated=true)
+# Hey, I'm Manoj Kumar.
 
-## Hey👋, It's Manoj
-A Passionate Software Engineer From Tamilnadu, India
+**Software Engineer | Somewhere between engineering and obsession.**
 
+Programming since high school. Curious by nature, engineer by profession, builder by choice.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/manojkumar20) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/itsmano.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/manojkumar20) 
+I build distributed systems, cloud-native applications, developer tools, AI-powered products, and open-source software.
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![GithubPages](https://img.shields.io/badge/github%20pages-121013?style=flat&logo=github&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat&logo=netlify&logoColor=#00C7B7) ![Ant-Design](https://img.shields.io/badge/-AntDesign-%230170FE?style=flat&logo=ant-design&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![Chakra](https://img.shields.io/badge/chakra-%234ED1C5.svg?style=flat&logo=chakraui&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=flat&logo=django&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=flat&logo=next.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat&logo=figma&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=flat&logo=plotly&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=flat&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![ManojKumar2920's Stats](https://github-readme-stats.vercel.app/api?username=ManojKumar2920&theme=dark&show_icons=true&hide_border=false&count_private=true)
-![ManojKumar2920's Streak](https://github-readme-streak-stats.herokuapp.com/?user=ManojKumar2920&theme=dark&hide_border=false)
+Based in Tamil Nadu, India.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ManojKumar2920&theme=dark&no-frame=false&no-bg=false&margin-w=4)
+[Portfolio](https://manoj-kumar.dev) · [LinkedIn](https://linkedin.com/in/manojkumar20) · [Instagram](https://instagram.com/itsmano.dev)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+## What I do
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ManojKumar2920&limit=5&theme=darkhub&combine_all_yearly_contributions=true)
+- Engineer scalable, event-driven distributed systems.
+- Build full-stack web, mobile, and desktop applications.
+- Design cloud-native infrastructure and microservices.
+- Explore AI agents, LLMs, and intelligent automation.
+- Build developer tools and open-source software.
+- Turn ideas into products.
 
-### 😂 Random Dev Meme
-<img src='https://memer-new.vercel.app/' style="height: 400px;"/>
+## Things I've built
+
+| Project | Description |
+| :--- | :--- |
+| [Crux](https://trycrux.in) | AI-powered business operating system. |
+| [Druppy](https://druppy.app) | Privacy-first, offline media conversion and editing application. |
+| [Move It](https://moveeit.com) | On-demand logistics platform powered by distributed microservices. |
+| Dot | Open-source agentic video editor. Currently building. |
+| [Portfolio](https://manoj-kumar.dev) | Interactive 3D web experience. Orpetron Site of the Day. |
+
+## Tech Stack
+
+### Languages
+
+![Languages](https://skillicons.dev/icons?i=go,ts,js,python,dart,html,css,bash)
+
+### Frontend
+
+![Frontend](https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,redux,threejs,bootstrap,jquery)
+
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-141414?style=flat-square&logo=reactquery&logoColor=FF4154)
+![Zustand](https://img.shields.io/badge/Zustand-141414?style=flat-square)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-141414?style=flat-square&logo=shadcnui&logoColor=white)
+![Radix UI](https://img.shields.io/badge/Radix_UI-141414?style=flat-square&logo=radixui&logoColor=white)
+![Motion](https://img.shields.io/badge/Motion-141414?style=flat-square&logo=framer&logoColor=white)
+![Ant Design](https://img.shields.io/badge/Ant_Design-141414?style=flat-square&logo=antdesign&logoColor=0170FE)
+![Chakra UI](https://img.shields.io/badge/Chakra_UI-141414?style=flat-square&logo=chakraui&logoColor=319795)
+
+### Mobile & Desktop
+
+![Mobile](https://skillicons.dev/icons?i=flutter,dart)
+
+![React Native](https://img.shields.io/badge/React_Native-141414?style=flat-square&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-141414?style=flat-square&logo=expo&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-141414?style=flat-square&logo=ffmpeg&logoColor=007808)
+
+### Backend
+
+![Backend](https://skillicons.dev/icons?i=go,nodejs,nestjs,express,fastapi,django,flask)
+
+![Gin](https://img.shields.io/badge/Gin-141414?style=flat-square&logo=gin&logoColor=00ADD8)
+![GORM](https://img.shields.io/badge/GORM-141414?style=flat-square&logo=go&logoColor=00ADD8)
+![REST API](https://img.shields.io/badge/REST_API-141414?style=flat-square)
+![WebSockets](https://img.shields.io/badge/WebSockets-141414?style=flat-square)
+
+### Distributed Systems & API Infrastructure
+
+![Distributed Systems](https://skillicons.dev/icons?i=kafka,redis,graphql)
+
+![gRPC](https://img.shields.io/badge/gRPC-141414?style=flat-square)
+![Protocol Buffers](https://img.shields.io/badge/Protocol_Buffers-141414?style=flat-square)
+![Kong](https://img.shields.io/badge/Kong_Gateway-141414?style=flat-square&logo=kong&logoColor=00D1B2)
+![Microservices](https://img.shields.io/badge/Microservices-141414?style=flat-square)
+![Event Driven Architecture](https://img.shields.io/badge/Event_Driven_Architecture-141414?style=flat-square)
+![OAuth 2.0](https://img.shields.io/badge/OAuth_2.0-141414?style=flat-square)
+![JWT](https://img.shields.io/badge/JWT-141414?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+### Databases & Storage
+
+![Databases](https://skillicons.dev/icons?i=postgres,redis,mongodb,mysql,sqlite)
+
+![Aurora](https://img.shields.io/badge/Amazon_Aurora-141414?style=flat-square)
+![Amazon S3](https://img.shields.io/badge/Amazon_S3-141414?style=flat-square&logo=amazons3&logoColor=569A31)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare_R2-141414?style=flat-square&logo=cloudflare&logoColor=F38020)
+
+### Cloud & DevOps
+
+![Cloud](https://skillicons.dev/icons?i=aws,cloudflare,docker,kubernetes,terraform,nginx,linux,githubactions,vercel,netlify)
+
+![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-141414?style=flat-square&logo=amazoneks&logoColor=FF9900)
+![Amazon MSK](https://img.shields.io/badge/Amazon_MSK-141414?style=flat-square)
+![Amazon EC2](https://img.shields.io/badge/Amazon_EC2-141414?style=flat-square&logo=amazonec2&logoColor=FF9900)
+![Amazon VPC](https://img.shields.io/badge/Amazon_VPC-141414?style=flat-square)
+![Secrets Manager](https://img.shields.io/badge/AWS_Secrets_Manager-141414?style=flat-square)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-141414?style=flat-square)
+
+### AI & Data Engineering
+
+![Python](https://skillicons.dev/icons?i=python,sklearn)
+
+![OpenAI](https://img.shields.io/badge/OpenAI-141414?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-141414?style=flat-square&logo=anthropic&logoColor=white)
+![LLMs](https://img.shields.io/badge/LLMs-141414?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-141414?style=flat-square)
+![AI Agents](https://img.shields.io/badge/AI_Agents-141414?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-141414?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-141414?style=flat-square&logo=numpy&logoColor=4DABCF)
+![Pandas](https://img.shields.io/badge/Pandas-141414?style=flat-square&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-141414?style=flat-square&logo=scipy&logoColor=8CAAE6)
+![Plotly](https://img.shields.io/badge/Plotly-141414?style=flat-square&logo=plotly&logoColor=white)
+
+### Developer Tools
+
+![Tools](https://skillicons.dev/icons?i=git,github,vscode,postman,figma,npm)
+
+![Nx](https://img.shields.io/badge/Nx-141414?style=flat-square&logo=nx&logoColor=white)
+![pnpm](https://img.shields.io/badge/pnpm-141414?style=flat-square&logo=pnpm&logoColor=F69220)
+![Claude Code](https://img.shields.io/badge/Claude_Code-141414?style=flat-square&logo=anthropic&logoColor=D97757)
+![Codex](https://img.shields.io/badge/Codex-141414?style=flat-square&logo=openai&logoColor=white)
+
+## GitHub Activity
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=manoswe&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=manoswe&theme=transparent&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=manoswe&layout=compact&theme=transparent&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=manoswe&theme=github-compact&hide_border=true&area=true" />
+</p>
 
 ---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg"
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-  <img
-    alt="github contribution grid snake animation"
-    src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg"
-  />
-</picture>
+<p align="center">
+  <i>Somewhere between engineering and obsession.</i>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=manoswe&color=808080&style=flat-square&label=Profile+views" />
+</p>
